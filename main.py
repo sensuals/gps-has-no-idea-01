@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "In 200 metres, turn left for North Airport. South Airport is 40 minutes "
-    "behind us, your gate closes in nine, and I have already wished you a "
-    "pleasant flight."
+    "In 200 metres, turn left for North Airport. I have already wished you a "
+    "pleasant flight from South Airport, 40 minutes behind us, gate closing "
+    "now."
 )
 
 
